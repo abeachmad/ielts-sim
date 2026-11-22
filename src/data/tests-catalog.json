@@ -1,0 +1,81 @@
+[
+  {
+    "id": "official-mock-001",
+    "title": "IELTS Academic Official Mock 001",
+    "category": "official-mock",
+    "targetBand": null,
+    "availableSkills": [
+      "listening",
+      "reading",
+      "writing"
+    ],
+    "dataPath": "src/data/tests/official-mock-001",
+    "assetsBaseUrl": "/assets/tests/official-mock-001"
+  },
+  {
+    "id": "drill-listening-band-8-001",
+    "title": "IELTS Listening Band 8 Drill 001",
+    "category": "practice-drill",
+    "targetBand": "8.0",
+    "availableSkills": [
+      "listening"
+    ],
+    "dataPath": "src/data/tests/drill-listening-band-8-001",
+    "assetsBaseUrl": "/assets/tests/drill-listening-band-8-001"
+  },
+  {
+    "id": "drill-reading-band-8-001",
+    "title": "IELTS Academic Reading Advanced Science & Human Perception (Band 8)",
+    "category": "practice-drill",
+    "targetBand": "8.0",
+    "availableSkills": [
+      "reading"
+    ],
+    "dataPath": "src/data/tests/drill-reading-band-8-001",
+    "assetsBaseUrl": "/assets/tests/drill-reading-band-8-001"
+  },
+  {
+    "id": "drill-reading-band-7-001",
+    "title": "IELTS Academic Reading: Engineering, Acoustics & Zoology (Band 7)",
+    "category": "practice-drill",
+    "targetBand": "7.0",
+    "availableSkills": [
+      "reading"
+    ],
+    "dataPath": "src/data/tests/drill-reading-band-7-001",
+    "assetsBaseUrl": "/assets/tests/drill-reading-band-7-001"
+  },
+  {
+    "id": "drill-reading-band-8-002",
+    "title": "IELTS Academic Reading Practice: Advanced Sciences (Band 8)",
+    "category": "practice-drill",
+    "targetBand": "8.0",
+    "availableSkills": [
+      "reading"
+    ],
+    "dataPath": "src/data/tests/drill-reading-band-8-002",
+    "assetsBaseUrl": "/assets/tests/drill-reading-band-8-002"
+  },
+  {
+    "id": "drill-reading-band-9-001",
+    "title": "IELTS Academic Reading Mastery: Epigraphy, Digital Economics & Quantum Biology (Band 9)",
+    "category": "practice-drill",
+    "targetBand": "9.0",
+    "availableSkills": [
+      "reading"
+    ],
+    "dataPath": "src/data/tests/drill-reading-band-9-001",
+    "assetsBaseUrl": "/assets/tests/drill-reading-band-9-001"
+  },
+  {
+    "id": "drill-writing-band-8-001",
+    "title": "IELTS Academic Writing: Renewable Energy Trends & The Cashless Society (Band 8)",
+    "category": "practice-drill",
+    "targetBand": "8.0",
+    "availableSkills": [
+      "writing"
+    ],
+    "dataPath": "src/data/tests/drill-writing-band-8-001",
+    "assetsBaseUrl": "/assets/tests/drill-writing-band-8-001"
+  }
+]

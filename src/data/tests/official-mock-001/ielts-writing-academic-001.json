@@ -1,0 +1,32 @@
+{
+  "id": "c557d9d5-108c-48a3-b1ec-ec6f60601fce",
+  "created_by": "ddd756bd-8e53-49e8-a5ff-729d004fef10",
+  "title": "IELTS Academic Writing: Renewable Energy Trends & Urban Traffic Solutions",
+  "status": "published",
+  "tasks": [
+    {
+      "id": "e1f395fc-8f64-414c-a2ba-7896bb200427",
+      "task_number": 1,
+      "task_type": "task1",
+      "title": "Writing Task 1: Renewable Energy Production",
+      "suggested_time": "20 mins",
+      "prompt": "The bar chart below shows the percentage of electricity generated from renewable energy sources in four different countries between 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "min_words": 150,
+      "max_words": "",
+      "image_url": "",
+      "figure_description": "A grouped bar chart titled 'Percentage of Electricity Generated from Renewable Sources (2010 - 2020)'. The y-axis represents the percentage of total electricity generated, ranging from 0% to 60% with increments of 10%. The x-axis represents three specific years: 2010, 2015, and 2020. A legend indicates four countries represented by different colored bars: Iceland (blue), Norway (green), Sweden (yellow), and Finland (red). In 2010, the data points are approximately: Iceland at 20%, Norway at 15%, Sweden at 8%, and Finland at 5%. In 2015, the values increase to: Iceland at 35%, Norway at 25%, Sweden at 18%, and Finland at 12%. By 2020, the values further rise to: Iceland at 55%, Norway at 40%, Sweden at 32%, and Finland at 20%. The visual layout clearly displays a consistent upward trend for all four countries across the decade."
+    },
+    {
+      "id": "10b223a6-d51d-4045-a3c8-4dbc8aac5da1",
+      "task_number": 2,
+      "task_type": "task2",
+      "title": "Writing Task 2: Urban Traffic Solutions",
+      "suggested_time": "40 mins",
+      "prompt": "Some people think that the most effective way to reduce traffic congestion in cities is to make public transport free. Others believe that charging drivers a heavy fee for entering city centres is a better solution.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+      "min_words": 250,
+      "max_words": "",
+      "image_url": "",
+      "figure_description": ""
+    }
+  ]
+}

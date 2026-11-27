@@ -76,7 +76,7 @@ export default function LobbyPage() {
       <div className="border-b-2 border-blue-800 bg-white">
         <div className="mx-auto flex h-16 max-w-6xl items-center px-6">
           <div className="border-l-4 border-blue-800 pl-3">
-            <h1 className="text-lg font-bold">IELTS CD Practice</h1>
+            <h1 className="text-lg font-bold">IELTS Practice</h1>
             <p className="text-xs text-gray-600">Computer-delivered test environment</p>
           </div>
         </div>

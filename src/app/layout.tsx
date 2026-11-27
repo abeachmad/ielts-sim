@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'CD-IELTS Simulator',
+  title: 'IELTS Simulator',
   description: 'Authentic computer-delivered IELTS practice environment',
 };
 
